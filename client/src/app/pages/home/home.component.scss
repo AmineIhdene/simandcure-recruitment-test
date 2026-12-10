@@ -1,0 +1,29 @@
+.home {
+  max-width: 640px;
+}
+
+.home__eyebrow {
+  margin: 0;
+  color: #6b7280;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.home__title {
+  margin: 0.25rem 0 1rem;
+}
+
+.home__intro {
+  line-height: 1.5;
+}
+
+.home__cta {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  background-color: #1f2937;
+  color: #fff;
+  text-decoration: none;
+}

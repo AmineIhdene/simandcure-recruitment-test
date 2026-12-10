@@ -1,10 +1,14 @@
 import { TestBed } from '@angular/core/testing';
+import { RouterModule } from '@angular/router';
+
 import { AppComponent } from './app.component';
+import { NavbarComponent } from './components/navbar/navbar.component';
 
 describe('AppComponent', () => {
   beforeEach(() =>
     TestBed.configureTestingModule({
-      declarations: [AppComponent],
+      imports: [RouterModule.forRoot([])],
+      declarations: [AppComponent, NavbarComponent],
     }),
   );
 
