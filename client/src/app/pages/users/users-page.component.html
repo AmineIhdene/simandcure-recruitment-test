@@ -1,4 +1,4 @@
-<h1>Users</h1>
+<h1 class="users-page__title">Users</h1>
 
 @switch (state) {
   @case ('loading') {
@@ -7,7 +7,7 @@
   @case ('error') {
     <div class="users-page__error" role="alert">
       <p>Could not load users. Is the server running?</p>
-      <button type="button" (click)="loadUsers()">Retry</button>
+      <button type="button" class="button" (click)="loadUsers()">Retry</button>
     </div>
   }
   @case ('loaded') {

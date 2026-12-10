@@ -1,21 +1,28 @@
-<article class="user-detail">
+<article class="user-detail card">
   <header class="user-detail__header">
-    <div>
+    <span class="avatar avatar--lg" aria-hidden="true">
+      {{ user.firstname[0] }}{{ user.lastname[0] }}
+    </span>
+    <div class="user-detail__identity">
       <h2 class="user-detail__name">
         {{ user.firstname }} {{ user.lastname }}
       </h2>
       <p class="user-detail__meta">
-        ID {{ user.id }} · {{ user.gender | titlecase }}
+        <span>ID {{ user.id }}</span>
+        <span
+          class="badge"
+          [class.badge--female]="user.gender === 'female'"
+          [class.badge--male]="user.gender === 'male'"
+          >{{ user.gender | titlecase }}</span
+        >
       </p>
     </div>
-    <button type="button" class="user-detail__close" (click)="closed.emit()">
-      Close
-    </button>
+    <button type="button" class="button" (click)="closed.emit()">Close</button>
   </header>
 
   <div class="user-detail__sections">
-    <section>
-      <h3>Contact</h3>
+    <section class="user-detail__section">
+      <h3 class="user-detail__section-title">Contact</h3>
       <dl class="user-detail__fields">
         <dt>Email</dt>
         <dd>{{ user.email }}</dd>
@@ -26,8 +33,8 @@
       </dl>
     </section>
 
-    <section>
-      <h3>Address</h3>
+    <section class="user-detail__section">
+      <h3 class="user-detail__section-title">Address</h3>
       <dl class="user-detail__fields">
         <dt>Street</dt>
         <dd>{{ user.address.street }}</dd>

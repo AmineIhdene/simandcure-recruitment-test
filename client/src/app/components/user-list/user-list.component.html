@@ -1,4 +1,4 @@
-<div class="user-list">
+<div class="user-list card">
   <table class="user-list__table">
     <thead>
       <tr>
@@ -20,19 +20,26 @@
         >
           <td>
             <span class="user-list__name">
-              <span class="user-list__avatar" aria-hidden="true">
+              <span class="avatar" aria-hidden="true">
                 {{ user.firstname[0] }}{{ user.lastname[0] }}
               </span>
               {{ user.firstname }} {{ user.lastname }}
             </span>
           </td>
-          <td>{{ user.email }}</td>
-          <td>{{ user.address.country }}</td>
-          <td>{{ user.gender | titlecase }}</td>
+          <td class="user-list__secondary">{{ user.email }}</td>
+          <td class="user-list__secondary">{{ user.address.country }}</td>
+          <td>
+            <span
+              class="badge"
+              [class.badge--female]="user.gender === 'female'"
+              [class.badge--male]="user.gender === 'male'"
+              >{{ user.gender | titlecase }}</span
+            >
+          </td>
         </tr>
       } @empty {
         <tr>
-          <td colspan="4">No users to display.</td>
+          <td class="user-list__empty" colspan="4">No users to display.</td>
         </tr>
       }
     </tbody>

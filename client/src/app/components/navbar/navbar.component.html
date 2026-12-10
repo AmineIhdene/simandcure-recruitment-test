@@ -1,22 +1,29 @@
-<nav class="navbar">
-  <span class="navbar__brand">User Directory</span>
+<nav class="navbar" aria-label="Main">
+  <div class="navbar__inner container">
+    <span class="navbar__brand">
+      <span class="navbar__logo" aria-hidden="true">UD</span>
+      User Directory
+    </span>
 
-  <ul class="navbar__links">
-    <li>
-      <a
-        routerLink="/home"
-        routerLinkActive="active"
-        ariaCurrentWhenActive="page"
-        >Home</a
-      >
-    </li>
-    <li>
-      <a
-        routerLink="/users"
-        routerLinkActive="active"
-        ariaCurrentWhenActive="page"
-        >Users</a
-      >
-    </li>
-  </ul>
+    <ul class="navbar__links">
+      <li>
+        <a
+          class="navbar__link"
+          routerLink="/home"
+          routerLinkActive="active"
+          ariaCurrentWhenActive="page"
+          >Home</a
+        >
+      </li>
+      <li>
+        <a
+          class="navbar__link"
+          routerLink="/users"
+          routerLinkActive="active"
+          ariaCurrentWhenActive="page"
+          >Users</a
+        >
+      </li>
+    </ul>
+  </div>
 </nav>

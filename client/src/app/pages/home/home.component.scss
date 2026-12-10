@@ -1,29 +1,36 @@
 .home {
-  max-width: 640px;
+  padding-block: 48px;
 }
 
 .home__eyebrow {
-  margin: 0;
-  color: #6b7280;
-  font-size: 0.875rem;
+  margin: 0 0 12px;
+  color: var(--color-accent);
+  font-size: 14px;
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 
 .home__title {
-  margin: 0.25rem 0 1rem;
+  margin: 0 0 16px;
+  font-size: 48px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
 }
 
 .home__intro {
-  line-height: 1.5;
+  max-width: 680px;
+  margin: 0 0 32px;
+  color: var(--color-text-secondary);
+  font-size: 18px;
 }
 
-.home__cta {
-  display: inline-block;
-  padding: 0.5rem 1rem;
-  border-radius: 4px;
-  background-color: #1f2937;
-  color: #fff;
-  text-decoration: none;
+@media (max-width: 600px) {
+  .home {
+    padding-block: 16px;
+  }
+
+  .home__title {
+    font-size: 36px;
+  }
 }
