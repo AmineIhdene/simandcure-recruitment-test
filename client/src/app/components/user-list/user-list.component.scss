@@ -1,0 +1,63 @@
+// Scrollable list so the details shown below stay in view.
+.user-list {
+  max-height: 24rem;
+  overflow: auto;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+}
+
+.user-list__table {
+  width: 100%;
+  border-collapse: collapse;
+
+  th,
+  td {
+    padding: 0.5rem 0.75rem;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: left;
+  }
+
+  th {
+    position: sticky;
+    top: 0;
+    background-color: #f9fafb;
+  }
+}
+
+.user-list__row {
+  cursor: pointer;
+
+  &:hover {
+    background-color: #f3f4f6;
+  }
+
+  &:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: -2px;
+  }
+
+  &.selected {
+    background-color: #dbeafe;
+  }
+}
+
+.user-list__name {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.user-list__avatar {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background-color: #1f2937;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}

@@ -1,0 +1,43 @@
+.user-detail {
+  padding: 1rem 1.5rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+}
+
+.user-detail__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.user-detail__name {
+  margin: 0;
+}
+
+.user-detail__meta {
+  margin: 0.25rem 0 0;
+  color: #6b7280;
+}
+
+.user-detail__sections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 0 1.5rem;
+}
+
+.user-detail__fields {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.25rem 1rem;
+  margin: 0;
+
+  dt {
+    color: #6b7280;
+  }
+
+  dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+}

@@ -1,0 +1,41 @@
+<article class="user-detail">
+  <header class="user-detail__header">
+    <div>
+      <h2 class="user-detail__name">
+        {{ user.firstname }} {{ user.lastname }}
+      </h2>
+      <p class="user-detail__meta">
+        ID {{ user.id }} · {{ user.gender | titlecase }}
+      </p>
+    </div>
+    <button type="button" class="user-detail__close" (click)="closed.emit()">
+      Close
+    </button>
+  </header>
+
+  <div class="user-detail__sections">
+    <section>
+      <h3>Contact</h3>
+      <dl class="user-detail__fields">
+        <dt>Email</dt>
+        <dd>{{ user.email }}</dd>
+        <dt>Phone</dt>
+        <dd>{{ user.phone }}</dd>
+        <dt>Cell</dt>
+        <dd>{{ user.cell }}</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h3>Address</h3>
+      <dl class="user-detail__fields">
+        <dt>Street</dt>
+        <dd>{{ user.address.street }}</dd>
+        <dt>City</dt>
+        <dd>{{ user.address.city }}</dd>
+        <dt>Country</dt>
+        <dd>{{ user.address.country }}</dd>
+      </dl>
+    </section>
+  </div>
+</article>

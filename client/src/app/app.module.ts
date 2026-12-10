@@ -5,6 +5,8 @@ import { BrowserModule } from '@angular/platform-browser';
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 import { NavbarComponent } from './components/navbar/navbar.component';
+import { UserDetailComponent } from './components/user-detail/user-detail.component';
+import { UserListComponent } from './components/user-list/user-list.component';
 import { HomeComponent } from './pages/home/home.component';
 import { UsersPageComponent } from './pages/users/users-page.component';
 
@@ -12,6 +14,8 @@ import { UsersPageComponent } from './pages/users/users-page.component';
   declarations: [
     AppComponent,
     NavbarComponent,
+    UserListComponent,
+    UserDetailComponent,
     HomeComponent,
     UsersPageComponent,
   ],

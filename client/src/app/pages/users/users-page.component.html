@@ -1,1 +1,33 @@
 <h1>Users</h1>
+
+@switch (state) {
+  @case ('loading') {
+    <p class="users-page__status" role="status">Loading users…</p>
+  }
+  @case ('error') {
+    <div class="users-page__error" role="alert">
+      <p>Could not load users. Is the server running?</p>
+      <button type="button" (click)="loadUsers()">Retry</button>
+    </div>
+  }
+  @case ('loaded') {
+    <div class="users-page__content">
+      <app-user-list
+        [users]="users"
+        [selectedUserId]="selectedUser?.id ?? null"
+        (userSelected)="selectUser($event)"
+      ></app-user-list>
+
+      @if (selectedUser) {
+        <app-user-detail
+          [user]="selectedUser"
+          (closed)="clearSelection()"
+        ></app-user-detail>
+      } @else {
+        <p class="users-page__status">
+          Select a user in the list to see their details.
+        </p>
+      }
+    </div>
+  }
+}
